@@ -1,0 +1,7 @@
+.env
+output.json
+output/
+__pycache__/
+temp.py
+tempCodeRunnerFile.py
+details.txt
